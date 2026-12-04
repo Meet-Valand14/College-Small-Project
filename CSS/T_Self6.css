@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #243047;
+}
+
+.header {
+    background: linear-gradient(120deg, #173b70, #2876a8);
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+.header h1 {
+    margin: 0;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.subtitle {
+    margin-bottom: 0;
+    color: #e2efff;
+}
+
+.container {
+    width: min(900px, 92%);
+    margin: 25px auto;
+}
+
+.panel, .github-panel {
+    background: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(25, 50, 80, 0.08);
+}
+
+h2 {
+    margin-top: 0;
+    color: #174574;
+}
+
+.bookInfo {
+    padding: 10px 12px;
+    margin: 8px 0;
+    background: #f2f6fc;
+    border-left: 4px solid #4386bd;
+    border-radius: 5px;
+}
+
+button {
+    background: #1769aa;
+    color: white;
+    border: 0;
+    border-radius: 6px;
+    padding: 11px 16px;
+    margin: 10px 8px 0 0;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #104d80;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input, select {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #dbeafe;
+    border-color: #2563eb;
+}
+
+.message {
+    margin-bottom: 0;
+    color: #334155;
+}
+
+.book-card {
+    max-width: 520px;
+    padding: 18px;
+    background: #eef4ff;
+    border: 1px solid #c8d9f2;
+    border-radius: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.book-card h3 {
+    margin-top: 0;
+    color: #174574;
+}
+
+.success {
+    color: #15803d;
+    font-weight: bold;
+}
+
+.error {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.github-panel a {
+    color: #1769aa;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    color: #64748b;
+}
